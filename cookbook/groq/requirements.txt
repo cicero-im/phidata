@@ -28,7 +28,7 @@ botocore==1.34.49
     #   s3transfer
 cachetools==5.3.2
     # via streamlit
-certifi==2024.2.2
+certifi==2024.7.4
     # via
     #   httpcore
     #   httpx
@@ -51,8 +51,10 @@ gitpython==3.1.42
     # via
     #   phidata
     #   streamlit
+greenlet==3.1.1
+    # via sqlalchemy
 groq==0.4.1
-    # via -r cookbook/groq/requirements.in
+    # via -r requirements.in
 h11==0.14.0
     # via httpcore
 httpcore==1.0.4
@@ -62,14 +64,12 @@ httpx==0.25.2
     #   groq
     #   openai
     #   phidata
-idna==3.6
+idna==3.7
     # via
     #   anyio
     #   httpx
     #   requests
-importlib-metadata==7.0.1
-    # via streamlit
-jinja2==3.1.3
+jinja2==3.1.6
     # via
     #   altair
     #   pydeck
@@ -96,7 +96,7 @@ numpy==1.26.4
     #   pydeck
     #   streamlit
 openai==1.12.0
-    # via -r cookbook/groq/requirements.in
+    # via -r requirements.in
 packaging==23.2
     # via
     #   altair
@@ -107,15 +107,15 @@ pandas==2.2.1
     #   altair
     #   streamlit
 pgvector==0.2.5
-    # via -r cookbook/groq/requirements.in
+    # via -r requirements.in
 phidata==2.3.46
-    # via -r cookbook/groq/requirements.in
-pillow==10.2.0
+    # via -r requirements.in
+pillow==10.3.0
     # via streamlit
 protobuf==4.25.3
     # via streamlit
 psycopg[binary]==3.1.18
-    # via -r cookbook/groq/requirements.in
+    # via -r requirements.in
 psycopg-binary==3.1.18
     # via psycopg
 pyarrow==15.0.0
@@ -135,12 +135,11 @@ pydeck==0.8.1b0
 pygments==2.17.2
     # via rich
 pypdf==4.0.2
-    # via -r cookbook/groq/requirements.in
+    # via -r requirements.in
 python-dateutil==2.8.2
     # via
     #   botocore
     #   pandas
-    #   streamlit
 python-dotenv==1.0.1
     # via
     #   phidata
@@ -153,7 +152,7 @@ referencing==0.33.0
     # via
     #   jsonschema
     #   jsonschema-specifications
-requests==2.31.0
+requests==2.32.2
     # via
     #   docker
     #   streamlit
@@ -178,9 +177,9 @@ sniffio==1.3.1
     #   httpx
     #   openai
 sqlalchemy==2.0.27
-    # via -r cookbook/groq/requirements.in
-streamlit==1.31.1
-    # via -r cookbook/groq/requirements.in
+    # via -r requirements.in
+streamlit==1.37.0
+    # via -r requirements.in
 tenacity==8.2.3
     # via streamlit
 toml==0.10.2
@@ -189,9 +188,9 @@ tomli==2.0.1
     # via phidata
 toolz==0.12.1
     # via altair
-tornado==6.4
+tornado==6.4.2
     # via streamlit
-tqdm==4.66.2
+tqdm==4.66.3
     # via openai
 typer==0.9.0
     # via phidata
@@ -208,14 +207,10 @@ typing-extensions==4.10.0
     #   typer
 tzdata==2024.1
     # via pandas
-tzlocal==5.2
-    # via streamlit
 urllib3==2.0.7
     # via
     #   botocore
     #   docker
     #   requests
-validators==0.22.0
+watchdog==4.0.2
     # via streamlit
-zipp==3.17.0
-    # via importlib-metadata
