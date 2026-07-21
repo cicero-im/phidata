@@ -25,7 +25,7 @@ botocore==1.34.45
     #   boto3
     #   phidata
     #   s3transfer
-cachetools==5.3.2
+cachetools==6.2.6
     # via streamlit
 certifi==2024.2.2
     # via
@@ -43,13 +43,15 @@ distro==1.9.0
 docker==7.0.0
     # via phidata
 duckdb==0.10.0
-    # via -r cookbook/data_eng/requirements.in
+    # via -r requirements.in
 gitdb==4.0.11
     # via gitpython
 gitpython==3.1.42
     # via
     #   phidata
     #   streamlit
+greenlet==3.5.3
+    # via sqlalchemy
 h11==0.14.0
     # via httpcore
 httpcore==1.0.3
@@ -63,8 +65,6 @@ idna==3.6
     #   anyio
     #   httpx
     #   requests
-importlib-metadata==7.0.1
-    # via streamlit
 jinja2==3.1.3
     # via
     #   altair
@@ -91,7 +91,7 @@ numpy==1.26.4
     #   pydeck
     #   streamlit
 openai==1.12.0
-    # via -r cookbook/data_eng/requirements.in
+    # via -r requirements.in
 packaging==23.2
     # via
     #   altair
@@ -99,11 +99,11 @@ packaging==23.2
     #   streamlit
 pandas==2.2.0
     # via
-    #   -r cookbook/data_eng/requirements.in
+    #   -r requirements.in
     #   altair
     #   streamlit
 phidata==2.3.46
-    # via -r cookbook/data_eng/requirements.in
+    # via -r requirements.in
 pillow==10.2.0
     # via streamlit
 protobuf==4.25.3
@@ -127,7 +127,6 @@ python-dateutil==2.8.2
     # via
     #   botocore
     #   pandas
-    #   streamlit
 python-dotenv==1.0.1
     # via
     #   phidata
@@ -145,9 +144,7 @@ requests==2.31.0
     #   docker
     #   streamlit
 rich==13.7.0
-    # via
-    #   phidata
-    #   streamlit
+    # via phidata
 rpds-py==0.18.0
     # via
     #   jsonschema
@@ -164,9 +161,9 @@ sniffio==1.3.0
     #   httpx
     #   openai
 sqlalchemy==2.0.27
-    # via -r cookbook/data_eng/requirements.in
-streamlit==1.31.1
-    # via -r cookbook/data_eng/requirements.in
+    # via -r requirements.in
+streamlit==1.54.0
+    # via -r requirements.in
 tenacity==8.2.3
     # via streamlit
 toml==0.10.2
@@ -175,13 +172,13 @@ tomli==2.0.1
     # via phidata
 toolz==0.12.1
     # via altair
-tornado==6.4
+tornado==6.5.7
     # via streamlit
 tqdm==4.66.2
     # via openai
 typer==0.9.0
     # via phidata
-typing-extensions==4.9.0
+typing-extensions==4.16.0
     # via
     #   openai
     #   phidata
@@ -192,14 +189,10 @@ typing-extensions==4.9.0
     #   typer
 tzdata==2024.1
     # via pandas
-tzlocal==5.2
-    # via streamlit
 urllib3==2.0.7
     # via
     #   botocore
     #   docker
     #   requests
-validators==0.22.0
+watchdog==6.0.0
     # via streamlit
-zipp==3.17.0
-    # via importlib-metadata
